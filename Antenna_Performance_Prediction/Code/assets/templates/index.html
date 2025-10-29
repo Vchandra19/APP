@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block contents %}
+<style>
+
+    h1
+    {
+        color:#FFD700; /* Orange color for heading */
+        font-size: 2rem; /* Increase font size */
+        font-family: 'Georgia', serif; /* Use a distinct font */
+        text-align: center; /* Center align the heading */
+        text-transform: uppercase; /* Make the heading uppercase */
+        letter-spacing: 2px; /* Increase letter spacing for style */
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* Add a subtle shadow */
+    }
+</style>
+<div class="content d-flex flex-column justify-content-center align-items-center" style="min-height: 80vh; text-align: center; padding: 20px;">
+    <h1 style="color: #FFD700; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);">Antenna Performance Prediction using Machine Learning Algorithm</h1>
+        
+    <div class="project-description" style="max-width: 600px; margin-top: 20px; color: #ffffff; background-color: rgba(0, 0, 0, 0.5); padding: 20px; border-radius: 10px;">
+        <h3 style="color: #FFD700;">Project Overview</h3>
+        <p>This project aims to develop a predictive model for antenna performance using machine learning techniques. By analyzing historical antenna data, we can identify patterns and factors that affect performance. This allows engineers to optimize designs and enhance functionality.</p>
+
+        <h3 style="color: #FFD700;">Key Objectives</h3>
+        <ul style="list-style-type: none; padding: 0; color: #f8f9fa;">
+            <li>Identify significant predictors of antenna performance.</li>
+            <li>Utilize algorithms like Random Forest and Neural Networks for prediction.</li>
+            <li>Implement data preprocessing techniques to handle noise and missing values.</li>
+            <li>Provide insights through visualizations to help engineers make informed decisions.</li>
+        </ul>
+
+        <h3 style="color: #FFD700;">How It Works</h3>
+        <p>The model is trained on synthetic data generated from simulated antenna measurements and validated using various metrics. Users can input their data into a web interface to obtain predictions and insights about potential performance issues.</p>
+    </div>
+</div>
+{% endblock %}

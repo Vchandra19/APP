@@ -1,0 +1,55 @@
+{% extends 'users/userbase.html' %}
+{% load static %}
+
+{% block contents %}
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Model Training Results</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .result {
+            margin-bottom: 20px;
+        }
+        .result h2 {
+            color: #333;
+        }
+        .loss-plot {
+            max-width: 800px;
+            margin: auto;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Model Training Results</h1>
+
+    <!-- Display evaluation metrics -->
+    <div class="result">
+        <h2>Evaluation Metrics</h2>
+        <p><strong>Mean Absolute Error (MAE):</strong> {{ mae }}</p>
+        <p><strong>Mean Squared Error (MSE):</strong> {{ mse }}</p>
+        <p><strong>Root Mean Squared Error (RMSE):</strong> {{ rmse }}</p>
+        <p><strong>R² Score:</strong> {{ r2 }}</p>
+    </div>
+
+    <!-- Display the plots -->
+    
+
+    <div class="result">
+        <h2>Actual vs Predicted Values</h2>
+        <img src="{% static 'actual_vs_predicted_s11.png' %}" alt="Actual vs Predicted S11 Values" class="loss-plot">
+    </div>
+
+    <div class="result">
+        <h2>Train vs Test Predictions</h2>
+        <img src="{% static 'train_vs_test_predictions.png' %}" alt="Train vs Test Predictions" class="loss-plot">
+    </div>
+</body>
+
+{% endblock %}

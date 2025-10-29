@@ -1,0 +1,75 @@
+{% extends 'users/userbase.html' %}
+
+{% block contents %}
+{% load static %}
+
+<div class="content">
+    <div class="card">
+        <h2>Understanding Antenna Performance</h2>
+        <p>Antenna performance is crucial in telecommunications, impacting signal strength, range, and overall communication quality. Understanding the factors that influence antenna performance is essential for optimizing designs and enhancing communication systems.</p>
+    </div>
+
+    <div class="card">
+        <h2>Data Collection and Analysis</h2>
+        <p>This project involves collecting a comprehensive dataset of antenna specifications, performance metrics, and environmental conditions. We analyze this data using machine learning algorithms to uncover patterns that affect performance, focusing on feature selection and engineering to improve accuracy.</p>
+    </div>
+
+    <div class="card">
+        <h2>Model Development</h2>
+        <p>We utilize machine learning techniques, including Random Forest and Support Vector Machines, to create a predictive model for antenna performance. The effectiveness of these models is assessed using metrics such as accuracy, precision, recall, and F1-score, with Random Forest highlighting feature importance.</p>
+    </div>
+
+    <div class="card">
+        <h2>Implementation and Impact</h2>
+        <p>The final model is deployed in a web application that allows engineers to input antenna parameters and receive real-time performance predictions. This functionality enables organizations to make informed design decisions, optimize configurations, and improve overall communication quality.</p>
+    </div>
+</div>
+
+<style>
+    body {
+        
+        font-family: 'Arial', sans-serif;
+        background-color: #f4f4f9;
+        color: #333;
+    }
+
+    .content {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+    .card {
+        border-radius: 10px;
+        padding: 20px;
+        background-color: #fff;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .card h2 {
+        margin-top: 0;
+        color: #007bff;
+        font-size: 1.5em;
+    }
+
+    .card p {
+        line-height: 1.6;
+    }
+
+    @media (max-width: 600px) {
+        .content {
+            padding: 10px;
+        }
+    }
+</style>
+
+{% endblock %}
